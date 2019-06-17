@@ -5,4 +5,4 @@ Robotics Process Automation (RPA) Guide
 
 ***
 
-Welcome to GSA's RPA Wiki - this is a shared portal designed to introduce and explain various processes, documentation, and resources related to GSA OCFO's RPA initiatives. Feel free to use this as a resources in your own exploration of automation!
+Welcome to GSA's RPA Wiki - this is a shared portal designed to introduce and explain various processes, documentation, and resources related to GSA OCFO's RPA initiatives. Feel free to use this as a resource in your own exploration of automation!
