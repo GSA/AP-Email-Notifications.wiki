@@ -2,7 +2,7 @@ OCFO’s RPA program is organized into two levels of responsibility, and four st
 
 The groups are as follows.
 
-RPA Executive Board, which is chaired by the Performance Improvement Officer. The board provides oversight and strategic management. They:
+RPA Executive Board, which is chaired by the Performance Improvement Officer. It:
      
 * Sets strategic direction
 * Ensures GSA-wide engagement
