@@ -8,8 +8,6 @@ This document serves as a handbook for both RPA Program Management and Project M
 
 This guide includes:
 * A primer on RPA to give context for the guidelines that follow.
-* A high-level view of programmatic and project management functions and responsibilities.
-* Descriptions of each programmatic function, which will evolve over time as a OCFO establishes a Center of Excellence (Or PMO?).
 * Guidelines for project implementation, including project management processes, artifacts, and tools. Project management guidelines are based on lessons learned from OCFO’s RPA projects to date.
 * Technical Guidelines and Best Practices
 * Authority to Operate (ATO) process
